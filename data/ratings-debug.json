@@ -1,5 +1,5 @@
 {
- "startedAt": "2026-11-23T22:02:14.424Z",
+ "startedAt": "2026-11-30T23:23:17.936Z",
  "attempts": [
   {
    "url": "https://drop-api.ea.com/rating/nhl-27?locale=en&limit=100&offset=0",
@@ -26,126 +26,126 @@
    "url": "https://www.ea.com/en/games/nhl/ratings/conferences-ratings/atlantic-division/0",
    "status": 200,
    "type": "text/html; charset=utf-8",
-   "bytes": 1573775,
+   "bytes": 1586781,
    "head": "<!DOCTYPE html><html dir=\"ltr\" data-logged-in=\"unknown\" lang=\"en\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width\" data-next-head=\"\"/><link as=\"font\" crossorigin=\"anonymous\" href=\"/fonts/nhl-27/Druk-Text-Wide-Super.woff2\" rel=\"preload\" type=\"font/woff2\" data-next-head=\"\"/><link as=\"font\" crossorigin=\"anonymous\" href=\"/fonts/nhl-27/SequelSans-Semi.woff2\" rel=\"preload\" type=\"font/woff2\" data-next-head=\"\"/><meta content=\"https://www.ea.com/meta/nhl/nhl-27-ratings-meta.jpg\" name=\"thumbnail\" data-next-head=\"\"/><title data-next-head=\"\">EA SPORTS™ NHL "
   },
   {
    "url": "https://www.ea.com/en/games/nhl/ratings/conferences-ratings/atlantic-division/0?page=2",
    "status": 200,
    "type": "text/html; charset=utf-8",
-   "bytes": 985207,
+   "bytes": 998213,
    "head": "<!DOCTYPE html><html dir=\"ltr\" data-logged-in=\"unknown\" lang=\"en\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width\" data-next-head=\"\"/><link as=\"font\" crossorigin=\"anonymous\" href=\"/fonts/nhl-27/Druk-Text-Wide-Super.woff2\" rel=\"preload\" type=\"font/woff2\" data-next-head=\"\"/><link as=\"font\" crossorigin=\"anonymous\" href=\"/fonts/nhl-27/SequelSans-Semi.woff2\" rel=\"preload\" type=\"font/woff2\" data-next-head=\"\"/><meta content=\"https://www.ea.com/meta/nhl/nhl-27-ratings-meta.jpg\" name=\"thumbnail\" data-next-head=\"\"/><title data-next-head=\"\">EA SPORTS™ NHL "
   },
   {
    "url": "https://www.ea.com/en/games/nhl/ratings/conferences-ratings/metropolitan-division/1",
    "status": 200,
    "type": "text/html; charset=utf-8",
-   "bytes": 1561657,
+   "bytes": 1574901,
    "head": "<!DOCTYPE html><html dir=\"ltr\" data-logged-in=\"unknown\" lang=\"en\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width\" data-next-head=\"\"/><link as=\"font\" crossorigin=\"anonymous\" href=\"/fonts/nhl-27/Druk-Text-Wide-Super.woff2\" rel=\"preload\" type=\"font/woff2\" data-next-head=\"\"/><link as=\"font\" crossorigin=\"anonymous\" href=\"/fonts/nhl-27/SequelSans-Semi.woff2\" rel=\"preload\" type=\"font/woff2\" data-next-head=\"\"/><meta content=\"https://www.ea.com/meta/nhl/nhl-27-ratings-meta.jpg\" name=\"thumbnail\" data-next-head=\"\"/><title data-next-head=\"\">EA SPORTS™ NHL "
   },
   {
    "url": "https://www.ea.com/en/games/nhl/ratings/conferences-ratings/metropolitan-division/1?page=2",
    "status": 200,
    "type": "text/html; charset=utf-8",
-   "bytes": 997421,
+   "bytes": 1010427,
    "head": "<!DOCTYPE html><html dir=\"ltr\" data-logged-in=\"unknown\" lang=\"en\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width\" data-next-head=\"\"/><link as=\"font\" crossorigin=\"anonymous\" href=\"/fonts/nhl-27/Druk-Text-Wide-Super.woff2\" rel=\"preload\" type=\"font/woff2\" data-next-head=\"\"/><link as=\"font\" crossorigin=\"anonymous\" href=\"/fonts/nhl-27/SequelSans-Semi.woff2\" rel=\"preload\" type=\"font/woff2\" data-next-head=\"\"/><meta content=\"https://www.ea.com/meta/nhl/nhl-27-ratings-meta.jpg\" name=\"thumbnail\" data-next-head=\"\"/><title data-next-head=\"\">EA SPORTS™ NHL "
   },
   {
    "url": "https://www.ea.com/en/games/nhl/ratings/conferences-ratings/central-division/2",
    "status": 200,
    "type": "text/html; charset=utf-8",
-   "bytes": 1556410,
+   "bytes": 1569416,
    "head": "<!DOCTYPE html><html dir=\"ltr\" data-logged-in=\"unknown\" lang=\"en\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width\" data-next-head=\"\"/><link as=\"font\" crossorigin=\"anonymous\" href=\"/fonts/nhl-27/Druk-Text-Wide-Super.woff2\" rel=\"preload\" type=\"font/woff2\" data-next-head=\"\"/><link as=\"font\" crossorigin=\"anonymous\" href=\"/fonts/nhl-27/SequelSans-Semi.woff2\" rel=\"preload\" type=\"font/woff2\" data-next-head=\"\"/><meta content=\"https://www.ea.com/meta/nhl/nhl-27-ratings-meta.jpg\" name=\"thumbnail\" data-next-head=\"\"/><title data-next-head=\"\">EA SPORTS™ NHL "
   },
   {
    "url": "https://www.ea.com/en/games/nhl/ratings/conferences-ratings/central-division/2?page=2",
    "status": 200,
    "type": "text/html; charset=utf-8",
-   "bytes": 843682,
+   "bytes": 856926,
    "head": "<!DOCTYPE html><html dir=\"ltr\" data-logged-in=\"unknown\" lang=\"en\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width\" data-next-head=\"\"/><link as=\"font\" crossorigin=\"anonymous\" href=\"/fonts/nhl-27/Druk-Text-Wide-Super.woff2\" rel=\"preload\" type=\"font/woff2\" data-next-head=\"\"/><link as=\"font\" crossorigin=\"anonymous\" href=\"/fonts/nhl-27/SequelSans-Semi.woff2\" rel=\"preload\" type=\"font/woff2\" data-next-head=\"\"/><meta content=\"https://www.ea.com/meta/nhl/nhl-27-ratings-meta.jpg\" name=\"thumbnail\" data-next-head=\"\"/><title data-next-head=\"\">EA SPORTS™ NHL "
   },
   {
    "url": "https://www.ea.com/en/games/nhl/ratings/conferences-ratings/pacific-division/3",
    "status": 200,
    "type": "text/html; charset=utf-8",
-   "bytes": 1552502,
+   "bytes": 1565746,
    "head": "<!DOCTYPE html><html dir=\"ltr\" data-logged-in=\"unknown\" lang=\"en\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width\" data-next-head=\"\"/><link as=\"font\" crossorigin=\"anonymous\" href=\"/fonts/nhl-27/Druk-Text-Wide-Super.woff2\" rel=\"preload\" type=\"font/woff2\" data-next-head=\"\"/><link as=\"font\" crossorigin=\"anonymous\" href=\"/fonts/nhl-27/SequelSans-Semi.woff2\" rel=\"preload\" type=\"font/woff2\" data-next-head=\"\"/><meta content=\"https://www.ea.com/meta/nhl/nhl-27-ratings-meta.jpg\" name=\"thumbnail\" data-next-head=\"\"/><title data-next-head=\"\">EA SPORTS™ NHL "
   },
   {
    "url": "https://www.ea.com/en/games/nhl/ratings/conferences-ratings/pacific-division/3?page=2",
    "status": 200,
    "type": "text/html; charset=utf-8",
-   "bytes": 667965,
+   "bytes": 681209,
    "head": "<!DOCTYPE html><html dir=\"ltr\" data-logged-in=\"unknown\" lang=\"en\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width\" data-next-head=\"\"/><link as=\"font\" crossorigin=\"anonymous\" href=\"/fonts/nhl-27/Druk-Text-Wide-Super.woff2\" rel=\"preload\" type=\"font/woff2\" data-next-head=\"\"/><link as=\"font\" crossorigin=\"anonymous\" href=\"/fonts/nhl-27/SequelSans-Semi.woff2\" rel=\"preload\" type=\"font/woff2\" data-next-head=\"\"/><meta content=\"https://www.ea.com/meta/nhl/nhl-27-ratings-meta.jpg\" name=\"thumbnail\" data-next-head=\"\"/><title data-next-head=\"\">EA SPORTS™ NHL "
   },
   {
    "url": "https://www.ea.com/en/games/nhl/ratings/positions-ratings/center/Center",
    "status": 200,
    "type": "text/html; charset=utf-8",
-   "bytes": 1574402,
+   "bytes": 1587646,
    "head": "<!DOCTYPE html><html dir=\"ltr\" data-logged-in=\"unknown\" lang=\"en\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width\" data-next-head=\"\"/><link as=\"font\" crossorigin=\"anonymous\" href=\"/fonts/nhl-27/Druk-Text-Wide-Super.woff2\" rel=\"preload\" type=\"font/woff2\" data-next-head=\"\"/><link as=\"font\" crossorigin=\"anonymous\" href=\"/fonts/nhl-27/SequelSans-Semi.woff2\" rel=\"preload\" type=\"font/woff2\" data-next-head=\"\"/><meta content=\"https://www.ea.com/meta/nhl/nhl-27-ratings-meta.jpg\" name=\"thumbnail\" data-next-head=\"\"/><title data-next-head=\"\">EA SPORTS™ NHL "
   },
   {
    "url": "https://www.ea.com/en/games/nhl/ratings/positions-ratings/center/Center?page=2",
    "status": 200,
    "type": "text/html; charset=utf-8",
-   "bytes": 992274,
+   "bytes": 1005042,
    "head": "<!DOCTYPE html><html dir=\"ltr\" data-logged-in=\"unknown\" lang=\"en\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width\" data-next-head=\"\"/><link as=\"font\" crossorigin=\"anonymous\" href=\"/fonts/nhl-27/Druk-Text-Wide-Super.woff2\" rel=\"preload\" type=\"font/woff2\" data-next-head=\"\"/><link as=\"font\" crossorigin=\"anonymous\" href=\"/fonts/nhl-27/SequelSans-Semi.woff2\" rel=\"preload\" type=\"font/woff2\" data-next-head=\"\"/><meta content=\"https://www.ea.com/meta/nhl/nhl-27-ratings-meta.jpg\" name=\"thumbnail\" data-next-head=\"\"/><title data-next-head=\"\">EA SPORTS™ NHL "
   },
   {
    "url": "https://www.ea.com/en/games/nhl/ratings/positions-ratings/left-wing/Left%20Wing",
    "status": 200,
    "type": "text/html; charset=utf-8",
-   "bytes": 1261418,
+   "bytes": 1274186,
    "head": "<!DOCTYPE html><html dir=\"ltr\" data-logged-in=\"unknown\" lang=\"en\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width\" data-next-head=\"\"/><link as=\"font\" crossorigin=\"anonymous\" href=\"/fonts/nhl-27/Druk-Text-Wide-Super.woff2\" rel=\"preload\" type=\"font/woff2\" data-next-head=\"\"/><link as=\"font\" crossorigin=\"anonymous\" href=\"/fonts/nhl-27/SequelSans-Semi.woff2\" rel=\"preload\" type=\"font/woff2\" data-next-head=\"\"/><meta content=\"https://www.ea.com/meta/nhl/nhl-27-ratings-meta.jpg\" name=\"thumbnail\" data-next-head=\"\"/><title data-next-head=\"\">EA SPORTS™ NHL "
   },
   {
    "url": "https://www.ea.com/en/games/nhl/ratings/positions-ratings/right-wing/Right%20Wing",
    "status": 200,
    "type": "text/html; charset=utf-8",
-   "bytes": 1422406,
+   "bytes": 1435650,
    "head": "<!DOCTYPE html><html dir=\"ltr\" data-logged-in=\"unknown\" lang=\"en\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width\" data-next-head=\"\"/><link as=\"font\" crossorigin=\"anonymous\" href=\"/fonts/nhl-27/Druk-Text-Wide-Super.woff2\" rel=\"preload\" type=\"font/woff2\" data-next-head=\"\"/><link as=\"font\" crossorigin=\"anonymous\" href=\"/fonts/nhl-27/SequelSans-Semi.woff2\" rel=\"preload\" type=\"font/woff2\" data-next-head=\"\"/><meta content=\"https://www.ea.com/meta/nhl/nhl-27-ratings-meta.jpg\" name=\"thumbnail\" data-next-head=\"\"/><title data-next-head=\"\">EA SPORTS™ NHL "
   },
   {
    "url": "https://www.ea.com/en/games/nhl/ratings/positions-ratings/left-defense/Left%20Defense",
    "status": 200,
    "type": "text/html; charset=utf-8",
-   "bytes": 1541651,
+   "bytes": 1554657,
    "head": "<!DOCTYPE html><html dir=\"ltr\" data-logged-in=\"unknown\" lang=\"en\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width\" data-next-head=\"\"/><link as=\"font\" crossorigin=\"anonymous\" href=\"/fonts/nhl-27/Druk-Text-Wide-Super.woff2\" rel=\"preload\" type=\"font/woff2\" data-next-head=\"\"/><link as=\"font\" crossorigin=\"anonymous\" href=\"/fonts/nhl-27/SequelSans-Semi.woff2\" rel=\"preload\" type=\"font/woff2\" data-next-head=\"\"/><meta content=\"https://www.ea.com/meta/nhl/nhl-27-ratings-meta.jpg\" name=\"thumbnail\" data-next-head=\"\"/><title data-next-head=\"\">EA SPORTS™ NHL "
   },
   {
    "url": "https://www.ea.com/en/games/nhl/ratings/positions-ratings/left-defense/Left%20Defense?page=2",
    "status": 200,
    "type": "text/html; charset=utf-8",
-   "bytes": 728668,
+   "bytes": 741674,
    "head": "<!DOCTYPE html><html dir=\"ltr\" data-logged-in=\"unknown\" lang=\"en\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width\" data-next-head=\"\"/><link as=\"font\" crossorigin=\"anonymous\" href=\"/fonts/nhl-27/Druk-Text-Wide-Super.woff2\" rel=\"preload\" type=\"font/woff2\" data-next-head=\"\"/><link as=\"font\" crossorigin=\"anonymous\" href=\"/fonts/nhl-27/SequelSans-Semi.woff2\" rel=\"preload\" type=\"font/woff2\" data-next-head=\"\"/><meta content=\"https://www.ea.com/meta/nhl/nhl-27-ratings-meta.jpg\" name=\"thumbnail\" data-next-head=\"\"/><title data-next-head=\"\">EA SPORTS™ NHL "
   },
   {
    "url": "https://www.ea.com/en/games/nhl/ratings/positions-ratings/right-defense/Right%20Defense",
    "status": 200,
    "type": "text/html; charset=utf-8",
-   "bytes": 1365877,
+   "bytes": 1378645,
    "head": "<!DOCTYPE html><html dir=\"ltr\" data-logged-in=\"unknown\" lang=\"en\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width\" data-next-head=\"\"/><link as=\"font\" crossorigin=\"anonymous\" href=\"/fonts/nhl-27/Druk-Text-Wide-Super.woff2\" rel=\"preload\" type=\"font/woff2\" data-next-head=\"\"/><link as=\"font\" crossorigin=\"anonymous\" href=\"/fonts/nhl-27/SequelSans-Semi.woff2\" rel=\"preload\" type=\"font/woff2\" data-next-head=\"\"/><meta content=\"https://www.ea.com/meta/nhl/nhl-27-ratings-meta.jpg\" name=\"thumbnail\" data-next-head=\"\"/><title data-next-head=\"\">EA SPORTS™ NHL "
   },
   {
    "url": "https://www.ea.com/en/games/nhl/ratings/positions-ratings/defense/Defense",
    "status": 404,
    "type": "text/html; charset=utf-8",
-   "bytes": 188431,
+   "bytes": 202636,
    "head": "<!DOCTYPE html><html dir=\"ltr\" data-logged-in=\"unknown\" lang=\"en\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width\" data-next-head=\"\"/><title data-next-head=\"\">404 - Official EA Site</title><link crossorigin=\"use-credentials\" href=\"https://drop-api.ea.com\" rel=\"preconnect\"/><link href=\"https://accounts.ea.com\" rel=\"preconnect\"/><link href=\"https://drop-assets.ea.com\" rel=\"preconnect\"/><link href=\"https://consent.trustarc.com\" rel=\"preconnect\"/><link as=\"font\" crossorigin=\"anonymous\" href=\"/fonts/ElectronicArts/ElectronicArtsDisplay-Light.woff2\" r"
   },
   {
    "url": "https://www.ea.com/en/games/nhl/ratings/positions-ratings/goalie/Goalie",
    "status": 200,
    "type": "text/html; charset=utf-8",
-   "bytes": 972043,
+   "bytes": 985049,
    "head": "<!DOCTYPE html><html dir=\"ltr\" data-logged-in=\"unknown\" lang=\"en\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width\" data-next-head=\"\"/><link as=\"font\" crossorigin=\"anonymous\" href=\"/fonts/nhl-27/Druk-Text-Wide-Super.woff2\" rel=\"preload\" type=\"font/woff2\" data-next-head=\"\"/><link as=\"font\" crossorigin=\"anonymous\" href=\"/fonts/nhl-27/SequelSans-Semi.woff2\" rel=\"preload\" type=\"font/woff2\" data-next-head=\"\"/><meta content=\"https://www.ea.com/meta/nhl/nhl-27-ratings-meta.jpg\" name=\"thumbnail\" data-next-head=\"\"/><title data-next-head=\"\">EA SPORTS™ NHL "
   },
   {
    "url": "https://www.ea.com/en/games/nhl/ratings/positions-ratings/goaltender/Goaltender",
    "status": 404,
    "type": "text/html; charset=utf-8",
-   "bytes": 188443,
+   "bytes": 202648,
    "head": "<!DOCTYPE html><html dir=\"ltr\" data-logged-in=\"unknown\" lang=\"en\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width\" data-next-head=\"\"/><title data-next-head=\"\">404 - Official EA Site</title><link crossorigin=\"use-credentials\" href=\"https://drop-api.ea.com\" rel=\"preconnect\"/><link href=\"https://accounts.ea.com\" rel=\"preconnect\"/><link href=\"https://drop-assets.ea.com\" rel=\"preconnect\"/><link href=\"https://consent.trustarc.com\" rel=\"preconnect\"/><link as=\"font\" crossorigin=\"anonymous\" href=\"/fonts/ElectronicArts/ElectronicArtsDisplay-Light.woff2\" r"
   }
  ],
