@@ -6,60 +6,18 @@
  "players": [
   {
    "u": "ryan",
-   "team": "Edmonton Oilers",
-   "host": true,
-   "tier": 2,
-   "div": "A"
+   "team": "",
+   "host": true
   },
   {
    "u": "jarvis",
-   "team": "Pittsburgh Penguins",
-   "host": false,
-   "tier": 1,
-   "div": "B"
-  },
-  {
-   "u": "jamie",
-   "team": "New York Islanders",
-   "host": false,
-   "tier": 1,
-   "div": "A"
-  },
-  {
-   "u": "aj",
-   "team": "Colorado Avalanche",
-   "host": false,
-   "tier": 4,
-   "div": "A"
-  },
-  {
-   "u": "graham",
-   "team": "Florida Panthers",
-   "host": false,
-   "tier": 3,
-   "div": "A"
+   "team": "",
+   "host": false
   },
   {
    "u": "freakas",
-   "team": "Tampa Bay Lightning",
-   "host": false,
-   "tier": 3,
-   "div": "B"
-  },
-  {
-   "u": "mains",
-   "team": "Dallas Stars",
-   "host": false,
-   "tier": 4,
-   "nick": "Make a Wish Mains",
-   "div": "B"
-  },
-  {
-   "u": "gio",
-   "team": "Washington Capitals",
-   "host": false,
-   "tier": 2,
-   "div": "B"
+   "team": "",
+   "host": false
   }
  ],
  "auth": {
@@ -73,990 +31,18 @@
    "iv": "NWKyDT2qAXPFz10X",
    "ct": "Phq3c9nn4rQIgHLsxB1XgLWCivGPnvzfZ8rHoCHQIqVWl0DsQ/suqCrnQKl1E0aQ"
   },
-  "jamie": {
-   "salt": "14PIezwMbxbXgatZdJ3gng==",
-   "iv": "S1ulFFMdFkQlXf8g",
-   "ct": "VkXSUxo2hCJI0X+7AyfGy2+/Losu5JQrGtJkzl3C6y1OEw90g/neNDjwvLbKDpYE"
-  },
-  "aj": {
-   "salt": "mJ4oGOf2tZkDYP76ra0/hQ==",
-   "iv": "vSHkY6fhDiwVtcw1",
-   "ct": "QQa+sAPIDvxhqoRDWqZmsFRpwXoochfkWbl9nSMn/3iHP99OrxDkFKiV1Lrfo7FO"
-  },
-  "graham": {
-   "salt": "1YBewQw68JT+Ce8wAVhTSQ==",
-   "iv": "FrhebrQtoQiZ0h6q",
-   "ct": "mOmqi1tTj3xq/8EDAmaO+EugjbbHRheWXzMwAl0JA/j04kfj1nDcwC4dNjSypH99"
-  },
   "freakas": {
    "salt": "/fF9vbjiYE47z02bwwIB+Q==",
    "iv": "GqQ/ykTypKowOi3z",
    "ct": "kgDzHPVIBYfgWCaa2K/AMCkVsR2on3/f9dLezrC5IN8xgBReDJM/3XQQxVbNVY+K"
-  },
-  "mains": {
-   "salt": "BQNTn+xD0m9gOH+hpEos5g==",
-   "iv": "eIK5s4Y2199vYG32",
-   "ct": "sNssdFqVzf8w9pjgapiFuNWq7EjtEXcT156q4aftt0aU4y45Pf9h5LbVl0Q0sRWM"
-  },
-  "gio": {
-   "salt": "9L2Fj0BUlKZCqIB9zHdsBg==",
-   "iv": "E0ZHDr/M+3assdm8",
-   "ct": "HDS5VH2K8d95OAnQId4wPca1LN+0sv3IdZ2BK6GQre+RKDPVhmIvQUIDyFzDFt/g"
   }
  },
  "tokenBox": {
   "iv": "6FC9GCSZkEgBUq5Z",
   "ct": "XnV0M7bm0b8DnkenQiTeEaBBxLx8bub9WpxsAM/ZMok1usS/fhJnSiGl+oFSpZNvFrQFOEdMq8JTJe1Svfw1WZ2QJw41Nk6DR5xU5J7Zdy/pWwSQkpSxa5Z2QDcBJgSwzIC94eDE6r61RUUc5Q=="
  },
- "games": [
-  {
-   "id": "mvbg0ibgvqzco",
-   "stage": "rs",
-   "home": "ryan",
-   "away": "jarvis",
-   "hs": 0,
-   "as": 2,
-   "result": "REG",
-   "playedAt": "2026-10-16",
-   "note": "Opening Day BTA",
-   "goals": {
-    "h": [],
-    "a": [
-     "Lizotte",
-     "Kindel"
-    ]
-   },
-   "assists": {
-    "h": [],
-    "a": [
-     [
-      "Dewar"
-     ],
-     [
-      "Korczak",
-      "Silovs"
-     ]
-    ]
-   },
-   "goalies": {
-    "h": "Andersen",
-    "a": "Silovs"
-   },
-   "saves": {
-    "h": 18,
-    "a": 12
-   },
-   "loggedBy": "ryan",
-   "createdAt": "2026-10-16T20:51:28.060Z",
-   "fixture": "ryan>jarvis#0",
-   "hab": "EDM",
-   "aab": "PIT",
-   "comeback": 0,
-   "hovr": 88,
-   "aovr": 86,
-   "htier": 2,
-   "atier": 1,
-   "hpow": 94,
-   "apow": 95,
-   "editedBy": "ryan",
-   "editedAt": "2026-10-16T20:53:31.105Z"
-  },
-  {
-   "id": "mvbo0wjumucs7",
-   "stage": "rs",
-   "home": "graham",
-   "away": "freakas",
-   "hs": 0,
-   "as": 2,
-   "result": "REG",
-   "playedAt": "2026-10-16",
-   "note": "",
-   "goals": {
-    "h": [],
-    "a": [
-     "Guentzel",
-     "Kucherov"
-    ]
-   },
-   "assists": {
-    "h": [],
-    "a": [
-     [
-      "Point"
-     ],
-     []
-    ]
-   },
-   "goalies": {
-    "h": "Markstrom",
-    "a": "Vasilevskiy"
-   },
-   "saves": {
-    "h": 17,
-    "a": 16
-   },
-   "loggedBy": "freakas",
-   "createdAt": "2026-10-17T00:35:43.434Z",
-   "fixture": "graham>freakas#0",
-   "hab": "FLA",
-   "aab": "TBL",
-   "comeback": 0,
-   "hovr": 86,
-   "aovr": 90,
-   "htier": 3,
-   "atier": 3,
-   "hpow": 89,
-   "apow": 93
-  },
-  {
-   "id": "mvfxtt6r9q97y",
-   "stage": "rs",
-   "home": "mains",
-   "away": "gio",
-   "hs": 4,
-   "as": 3,
-   "result": "REG",
-   "playedAt": "2026-10-19",
-   "note": "Down 3-1 in the 3rd",
-   "goals": {
-    "h": [
-     "Hintz",
-     "Robertson",
-     "Bichsel",
-     "Hryckowian"
-    ],
-    "a": [
-     "Ovechkin",
-     "Strome",
-     "Protas"
-    ]
-   },
-   "assists": {
-    "h": [
-     [
-      "Steel",
-      "Robertson"
-     ],
-     [
-      "Steel",
-      "Myers"
-     ],
-     [
-      "Seguin",
-      "Lundkvist"
-     ],
-     [
-      "Kiviranta"
-     ]
-    ],
-    "a": [
-     [
-      "Jenner"
-     ],
-     [
-      "Wilson"
-     ],
-     []
-    ]
-   },
-   "goalies": {
-    "h": "Oettinger",
-    "a": "Thompson"
-   },
-   "saves": {
-    "h": 20,
-    "a": 9
-   },
-   "loggedBy": "jarvis",
-   "createdAt": "2026-10-20T00:21:13.347Z",
-   "fixture": "mains>gio#0",
-   "hab": "DAL",
-   "aab": "WSH",
-   "comeback": 2,
-   "hovr": 89,
-   "aovr": 87,
-   "htier": 4,
-   "atier": 2,
-   "hpow": 89,
-   "apow": 93
-  },
-  {
-   "id": "mvfyndt0ltl25",
-   "stage": "rs",
-   "home": "freakas",
-   "away": "mains",
-   "hs": 1,
-   "as": 0,
-   "result": "SO",
-   "playedAt": "2026-10-19",
-   "note": "",
-   "goals": {
-    "h": [
-     ""
-    ],
-    "a": []
-   },
-   "assists": {
-    "h": [],
-    "a": []
-   },
-   "goalies": {
-    "h": "Vasilevskiy",
-    "a": "Oettinger"
-   },
-   "saves": {
-    "h": 21,
-    "a": 14
-   },
-   "loggedBy": "jarvis",
-   "createdAt": "2026-10-20T00:44:13.092Z",
-   "fixture": "freakas>mains#0",
-   "hab": "TBL",
-   "aab": "DAL",
-   "comeback": 0,
-   "hovr": 90,
-   "aovr": 89,
-   "htier": 3,
-   "atier": 4,
-   "hpow": 93,
-   "apow": 89
-  },
-  {
-   "id": "mvg63ycbwrlnd",
-   "stage": "rs",
-   "home": "freakas",
-   "away": "gio",
-   "hs": 2,
-   "as": 0,
-   "result": "REG",
-   "playedAt": "2026-10-19",
-   "note": "",
-   "goals": {
-    "h": [
-     "Point",
-     "Girgensons"
-    ],
-    "a": []
-   },
-   "assists": {
-    "h": [
-     [
-      "D’Astous"
-     ],
-     []
-    ],
-    "a": []
-   },
-   "goalies": {
-    "h": "Vasilevskiy",
-    "a": "Thompson"
-   },
-   "saves": {
-    "h": 20,
-    "a": 10
-   },
-   "loggedBy": "jarvis",
-   "createdAt": "2026-10-20T04:13:03.515Z",
-   "fixture": "freakas>gio#0",
-   "hab": "TBL",
-   "aab": "WSH",
-   "comeback": 0,
-   "hovr": 90,
-   "aovr": 87,
-   "htier": 3,
-   "atier": 2,
-   "hpow": 93,
-   "apow": 93,
-   "editedBy": "jarvis",
-   "editedAt": "2026-10-20T04:14:58.614Z"
-  },
-  {
-   "id": "mvgyt991k6p66",
-   "stage": "rs",
-   "home": "gio",
-   "away": "ryan",
-   "hs": 1,
-   "as": 4,
-   "result": "REG",
-   "playedAt": "2026-10-20",
-   "note": "Logan Thompson Benched",
-   "goals": {
-    "h": [
-     "Kyrou"
-    ],
-    "a": [
-     "McDavid",
-     "McDavid",
-     "Janmark",
-     "Dickinson"
-    ]
-   },
-   "assists": {
-    "h": [
-     [
-      "Potas"
-     ]
-    ],
-    "a": [
-     [
-      "Janmark",
-      "Savoie"
-     ],
-     [
-      "Kapanen"
-     ],
-     [
-      "Hymin"
-     ],
-     [
-      "Podkolzin"
-     ]
-    ]
-   },
-   "goalies": {
-    "h": "Thompson",
-    "a": "Andersen"
-   },
-   "saves": {
-    "h": 14,
-    "a": 18
-   },
-   "loggedBy": "ryan",
-   "createdAt": "2026-10-20T17:36:33.301Z",
-   "fixture": "gio>ryan#0",
-   "hab": "WSH",
-   "aab": "EDM",
-   "comeback": 0,
-   "hovr": 87,
-   "aovr": 88,
-   "htier": 2,
-   "atier": 2,
-   "hpow": 93,
-   "apow": 94
-  },
-  {
-   "id": "mvh658vh6g4tv",
-   "stage": "rs",
-   "home": "graham",
-   "away": "mains",
-   "hs": 4,
-   "as": 3,
-   "result": "REG",
-   "playedAt": "2026-10-20",
-   "note": "",
-   "goals": {
-    "h": [
-     "M. Tkachuk",
-     "R. Gudas",
-     "J. Gadjovich",
-     "Forsling"
-    ],
-    "a": [
-     "J. Benn",
-     "J. Benn",
-     "R. Hintz"
-    ]
-   },
-   "assists": {
-    "h": [
-     [
-      "E. Luostarinen"
-     ],
-     [
-      "S.jones",
-      "J. Gadjovich"
-     ],
-     [],
-     [
-      "L. Eller",
-      "Ekblad"
-     ]
-    ],
-    "a": [
-     [
-      "Steel"
-     ],
-     [
-      "Steel"
-     ],
-     []
-    ]
-   },
-   "goalies": {
-    "h": "Markstrom",
-    "a": "Oettinger"
-   },
-   "saves": {
-    "h": 22,
-    "a": 9
-   },
-   "loggedBy": "graham",
-   "createdAt": "2026-10-20T21:01:49.997Z",
-   "fixture": "graham>mains#0",
-   "hab": "FLA",
-   "aab": "DAL",
-   "comeback": 1,
-   "hovr": 86,
-   "aovr": 89,
-   "htier": 3,
-   "atier": 4,
-   "hpow": 89,
-   "apow": 89
-  },
-  {
-   "id": "mvh8f6n0c3fde",
-   "stage": "rs",
-   "home": "ryan",
-   "away": "graham",
-   "hs": 1,
-   "as": 2,
-   "result": "OT",
-   "playedAt": "2026-10-20",
-   "note": "",
-   "goals": {
-    "h": [
-     "R. Shea"
-    ],
-    "a": [
-     "A.Barkov",
-     "J. Gadjovich"
-    ]
-   },
-   "assists": {
-    "h": [
-     [
-      "R. Nugent-Hopkins",
-      "S. Mukhamadullin"
-     ]
-    ],
-    "a": [
-     [
-      "L. Eller",
-      "J. Gadjovich"
-     ],
-     [
-      "S. Reinhart"
-     ]
-    ]
-   },
-   "goalies": {
-    "h": "Andersen",
-    "a": "Markstrom"
-   },
-   "saves": {
-    "h": 20,
-    "a": 26
-   },
-   "loggedBy": "graham",
-   "createdAt": "2026-10-20T22:05:32.892Z",
-   "fixture": "ryan>graham#0",
-   "hab": "EDM",
-   "aab": "FLA",
-   "comeback": 0,
-   "hovr": 88,
-   "aovr": 86,
-   "htier": 2,
-   "atier": 3,
-   "hpow": 94,
-   "apow": 89,
-   "editedBy": "ryan",
-   "editedAt": "2026-10-21T02:12:59.741Z"
-  },
-  {
-   "id": "mvhcmozkaj2g6",
-   "stage": "rs",
-   "home": "jamie",
-   "away": "aj",
-   "hs": 2,
-   "as": 0,
-   "result": "REG",
-   "playedAt": "2026-10-20",
-   "note": "",
-   "goals": {
-    "h": [
-     "Eklund",
-     "Palmieri"
-    ],
-    "a": []
-   },
-   "assists": {
-    "h": [
-     [
-      "Pelech"
-     ],
-     [
-      "Heineman"
-     ]
-    ],
-    "a": []
-   },
-   "goalies": {
-    "h": "Sorokin",
-    "a": "Wedgewood"
-   },
-   "saves": {
-    "h": 13,
-    "a": 12
-   },
-   "loggedBy": "jamie",
-   "createdAt": "2026-10-21T00:03:21.728Z",
-   "fixture": "jamie>aj#0",
-   "hab": "NYI",
-   "aab": "COL",
-   "comeback": 0,
-   "hovr": 89,
-   "aovr": 88,
-   "htier": 1,
-   "atier": 4,
-   "hpow": 98,
-   "apow": 88
-  },
-  {
-   "id": "mvhdfsd4ved3l",
-   "stage": "rs",
-   "home": "aj",
-   "away": "graham",
-   "hs": 2,
-   "as": 1,
-   "result": "SO",
-   "playedAt": "2026-10-20",
-   "note": "",
-   "goals": {
-    "h": [
-     "Kulak",
-     ""
-    ],
-    "a": [
-     "Barkov"
-    ]
-   },
-   "assists": {
-    "h": [
-     [
-      "Schwartz",
-      "Burns"
-     ],
-     []
-    ],
-    "a": []
-   },
-   "goalies": {
-    "h": "Wedgewood",
-    "a": "Markstrom"
-   },
-   "saves": {
-    "h": 18,
-    "a": 1
-   },
-   "loggedBy": "jarvis",
-   "createdAt": "2026-10-21T00:25:59.128Z",
-   "fixture": "aj>graham#0",
-   "hab": "COL",
-   "aab": "FLA",
-   "comeback": 0,
-   "hovr": 88,
-   "aovr": 86,
-   "htier": 4,
-   "atier": 3,
-   "hpow": 88,
-   "apow": 89
-  },
-  {
-   "id": "mvhe65i8wa9il",
-   "stage": "rs",
-   "home": "jarvis",
-   "away": "jamie",
-   "hs": 3,
-   "as": 2,
-   "result": "REG",
-   "playedAt": "2026-10-20",
-   "note": "",
-   "goals": {
-    "h": [
-     "Carlile",
-     "Van Riemsdyk",
-     "Robertson"
-    ],
-    "a": [
-     "Eklund",
-     "Eklund"
-    ]
-   },
-   "assists": {
-    "h": [
-     [
-      "Malkin",
-      "Karlsson"
-     ],
-     [
-      "Chinakov",
-      "Novak"
-     ],
-     [
-      "Carlile"
-     ]
-    ],
-    "a": [
-     [
-      "Shenn"
-     ],
-     []
-    ]
-   },
-   "goalies": {
-    "h": "Silovs",
-    "a": "Sorokin"
-   },
-   "saves": {
-    "h": 14,
-    "a": 14
-   },
-   "loggedBy": "aj",
-   "createdAt": "2026-10-21T00:46:29.217Z",
-   "fixture": "jarvis>jamie#0",
-   "hab": "PIT",
-   "aab": "NYI",
-   "comeback": 0,
-   "hovr": 86,
-   "aovr": 89,
-   "htier": 1,
-   "atier": 1,
-   "hpow": 95,
-   "apow": 98
-  },
-  {
-   "id": "mvhewtroxl72c",
-   "stage": "rs",
-   "home": "jarvis",
-   "away": "aj",
-   "hs": 4,
-   "as": 0,
-   "result": "REG",
-   "playedAt": "2026-10-20",
-   "note": "",
-   "goals": {
-    "h": [
-     "Crosby",
-     "Crosby",
-     "Kindel",
-     "Kuzmenko"
-    ],
-    "a": []
-   },
-   "assists": {
-    "h": [
-     [
-      "Girard",
-      "Karlsson"
-     ],
-     [
-      "Girard",
-      "Van Riemsdysk"
-     ],
-     [
-      "Kindell",
-      "Robertson"
-     ],
-     [
-      "Lapierre",
-      "Carlile"
-     ]
-    ],
-    "a": []
-   },
-   "goalies": {
-    "h": "Silovs",
-    "a": "Wedgewood"
-   },
-   "saves": {
-    "h": 9,
-    "a": 7
-   },
-   "loggedBy": "jarvis",
-   "createdAt": "2026-10-21T01:07:13.717Z",
-   "fixture": "jarvis>aj#0",
-   "hab": "PIT",
-   "aab": "COL",
-   "comeback": 0,
-   "hovr": 86,
-   "aovr": 88,
-   "htier": 1,
-   "atier": 4,
-   "hpow": 95,
-   "apow": 88,
-   "editedBy": "jarvis",
-   "editedAt": "2026-10-21T01:31:17.177Z"
-  },
-  {
-   "id": "mvhfmbiy2a1n8",
-   "stage": "rs",
-   "home": "aj",
-   "away": "freakas",
-   "hs": 0,
-   "as": 2,
-   "result": "REG",
-   "playedAt": "2026-10-20",
-   "note": "",
-   "goals": {
-    "h": [],
-    "a": [
-     "Girgensons",
-     "Goncalves"
-    ]
-   },
-   "assists": {
-    "h": [],
-    "a": [
-     [
-      "Kucherov"
-     ],
-     [
-      "Mikheyev"
-     ]
-    ]
-   },
-   "goalies": {
-    "h": "Wedgewood",
-    "a": "Vasilevskiy"
-   },
-   "saves": {
-    "h": 12,
-    "a": 14
-   },
-   "loggedBy": "jarvis",
-   "createdAt": "2026-10-21T01:27:03.130Z",
-   "fixture": "aj>freakas#0",
-   "hab": "COL",
-   "aab": "TBL",
-   "comeback": 0,
-   "hovr": 88,
-   "aovr": 90,
-   "htier": 4,
-   "atier": 3,
-   "hpow": 88,
-   "apow": 93
-  },
-  {
-   "id": "mvhgd0m808ckw",
-   "stage": "rs",
-   "home": "jamie",
-   "away": "graham",
-   "hs": 2,
-   "as": 1,
-   "result": "REG",
-   "playedAt": "2026-10-20",
-   "note": "",
-   "goals": {
-    "h": [
-     "Eklund",
-     "Pulock"
-    ],
-    "a": [
-     "M. Tkachuk"
-    ]
-   },
-   "assists": {
-    "h": [
-     [
-      "Palat"
-     ],
-     [
-      "Pelech"
-     ]
-    ],
-    "a": [
-     [
-      "Bennett"
-     ]
-    ]
-   },
-   "goalies": {
-    "h": "Sorokin",
-    "a": "Markstrom"
-   },
-   "saves": {
-    "h": 11,
-    "a": 18
-   },
-   "loggedBy": "jamie",
-   "createdAt": "2026-10-21T01:47:48.704Z",
-   "fixture": "jamie>graham#0",
-   "hab": "NYI",
-   "aab": "FLA",
-   "comeback": 0,
-   "hovr": 89,
-   "aovr": 86,
-   "htier": 1,
-   "atier": 3,
-   "hpow": 98,
-   "apow": 89
-  },
-  {
-   "id": "mvhibo9xvywto",
-   "stage": "rs",
-   "home": "ryan",
-   "away": "jamie",
-   "hs": 4,
-   "as": 1,
-   "result": "REG",
-   "playedAt": "2026-10-20",
-   "note": "",
-   "goals": {
-    "h": [
-     "Murphy",
-     "McDavid",
-     "Frederic",
-     "Mukhamadullin"
-    ],
-    "a": [
-     "DeAngelo"
-    ]
-   },
-   "assists": {
-    "h": [
-     [
-      "Ekholm"
-     ],
-     [
-      "Hyman"
-     ],
-     [
-      "Samanski"
-     ],
-     []
-    ],
-    "a": [
-     [
-      "Horvat"
-     ]
-    ]
-   },
-   "goalies": {
-    "h": "Andersen",
-    "a": "Sorokin"
-   },
-   "saves": {
-    "h": 10,
-    "a": 20
-   },
-   "loggedBy": "ryan",
-   "createdAt": "2026-10-21T02:42:45.285Z",
-   "fixture": "ryan>jamie#0",
-   "hab": "EDM",
-   "aab": "NYI",
-   "comeback": 0,
-   "hovr": 88,
-   "aovr": 89,
-   "htier": 2,
-   "atier": 1,
-   "hpow": 94,
-   "apow": 98
-  },
-  {
-   "id": "mvig484qcnou6",
-   "stage": "rs",
-   "home": "gio",
-   "away": "jarvis",
-   "hs": 0,
-   "as": 1,
-   "result": "OT",
-   "playedAt": "2026-10-21",
-   "note": "",
-   "goals": {
-    "h": [],
-    "a": [
-     "Lizotte"
-    ]
-   },
-   "assists": {
-    "h": [],
-    "a": [
-     [
-      "Letang",
-      "Malkin"
-     ]
-    ]
-   },
-   "goalies": {
-    "h": "Thompson",
-    "a": "Silovs"
-   },
-   "saves": {
-    "h": 14,
-    "a": 19
-   },
-   "loggedBy": "jarvis",
-   "createdAt": "2026-10-21T18:28:44.714Z",
-   "fixture": "gio>jarvis#0",
-   "hab": "WSH",
-   "aab": "PIT",
-   "comeback": 0,
-   "hovr": 87,
-   "aovr": 86,
-   "htier": 2,
-   "atier": 1,
-   "hpow": 93,
-   "apow": 95
-  },
-  {
-   "id": "mviuu831s16rb",
-   "stage": "rs",
-   "home": "jamie",
-   "away": "freakas",
-   "hs": 2,
-   "as": 1,
-   "result": "REG",
-   "playedAt": "2026-10-21",
-   "note": "",
-   "goals": {
-    "h": [
-     "Duclair",
-     "Schaefer"
-    ],
-    "a": [
-     "Girgensons"
-    ]
-   },
-   "assists": {
-    "h": [
-     [
-      "Holmstrom"
-     ],
-     [
-      "Horvat",
-      "Pelech"
-     ]
-    ],
-    "a": [
-     [
-      "Cernak",
-      "Mikheyev"
-     ]
-    ]
-   },
-   "goalies": {
-    "h": "Sorokin",
-    "a": "Vasilevskiy"
-   },
-   "saves": {
-    "h": 7,
-    "a": 33
-   },
-   "loggedBy": "jamie",
-   "createdAt": "2026-10-22T01:20:52.333Z",
-   "fixture": "jamie>freakas#0",
-   "hab": "NYI",
-   "aab": "TBL",
-   "comeback": 1,
-   "hovr": 89,
-   "aovr": 90,
-   "htier": 1,
-   "atier": 3,
-   "hpow": 98,
-   "apow": 93
-  }
- ],
- "phase": "season",
+ "games": [],
+ "phase": "setup",
  "history": [],
  "divisions": {
   "A": {
@@ -1067,102 +53,1150 @@
   }
  },
  "draftOrder": [
-  "aj",
   "freakas",
   "ryan",
-  "mains",
-  "graham",
-  "gio",
-  "jarvis",
-  "jamie"
+  "jarvis"
  ],
  "playoffs": null,
- "draft": {
-  "order": [
-   "aj",
-   "freakas",
-   "ryan",
-   "mains",
-   "graham",
-   "gio",
-   "jarvis",
-   "jamie"
-  ],
-  "picks": {
-   "aj": "COL",
-   "freakas": "TBL",
-   "ryan": "EDM",
-   "mains": "DAL",
-   "graham": "FLA",
-   "gio": "WSH",
-   "jarvis": "PIT",
-   "jamie": "NYI"
-  },
-  "pickAt": {
-   "aj": "2026-10-16T18:39:59.136Z",
-   "freakas": "2026-10-16T18:40:13.546Z",
-   "ryan": "2026-10-16T18:40:32.880Z",
-   "mains": "2026-10-16T18:40:49.344Z",
-   "graham": "2026-10-16T18:41:13.502Z",
-   "gio": "2026-10-16T18:41:23.035Z",
-   "jarvis": "2026-10-16T18:41:32.067Z",
-   "jamie": "2026-10-16T18:41:35.958Z"
-  },
-  "auto": {},
-  "startedAt": "2026-10-16T18:39:46.420Z",
-  "clockAt": "2026-10-16T18:41:35.958Z",
-  "paused": null,
-  "doneAt": "2026-10-16T18:41:35.958Z"
- },
- "archive": [],
+ "draft": null,
+ "archive": [
+  {
+   "season": "Season 1 (original 8-player league)",
+   "finishedAt": "2026-12-09T00:47:26.295Z",
+   "champion": null,
+   "championTeam": "",
+   "gamesPer": 12,
+   "divisions": {
+    "A": {
+     "name": "Division A"
+    },
+    "B": {
+     "name": "Division B"
+    }
+   },
+   "players": [
+    {
+     "u": "ryan",
+     "team": "Edmonton Oilers",
+     "div": "A"
+    },
+    {
+     "u": "jarvis",
+     "team": "Pittsburgh Penguins",
+     "div": "B"
+    },
+    {
+     "u": "jamie",
+     "team": "New York Islanders",
+     "div": "A"
+    },
+    {
+     "u": "aj",
+     "team": "Colorado Avalanche",
+     "div": "A"
+    },
+    {
+     "u": "graham",
+     "team": "Florida Panthers",
+     "div": "A"
+    },
+    {
+     "u": "freakas",
+     "team": "Tampa Bay Lightning",
+     "div": "B"
+    },
+    {
+     "u": "mains",
+     "team": "Dallas Stars",
+     "div": "B"
+    },
+    {
+     "u": "gio",
+     "team": "Washington Capitals",
+     "div": "B"
+    }
+   ],
+   "draft": {
+    "order": [
+     "aj",
+     "freakas",
+     "ryan",
+     "mains",
+     "graham",
+     "gio",
+     "jarvis",
+     "jamie"
+    ],
+    "picks": {
+     "aj": "COL",
+     "freakas": "TBL",
+     "ryan": "EDM",
+     "mains": "DAL",
+     "graham": "FLA",
+     "gio": "WSH",
+     "jarvis": "PIT",
+     "jamie": "NYI"
+    },
+    "pickAt": {
+     "aj": "2026-10-16T18:39:59.136Z",
+     "freakas": "2026-10-16T18:40:13.546Z",
+     "ryan": "2026-10-16T18:40:32.880Z",
+     "mains": "2026-10-16T18:40:49.344Z",
+     "graham": "2026-10-16T18:41:13.502Z",
+     "gio": "2026-10-16T18:41:23.035Z",
+     "jarvis": "2026-10-16T18:41:32.067Z",
+     "jamie": "2026-10-16T18:41:35.958Z"
+    },
+    "auto": {},
+    "startedAt": "2026-10-16T18:39:46.420Z",
+    "clockAt": "2026-10-16T18:41:35.958Z",
+    "paused": null,
+    "doneAt": "2026-10-16T18:41:35.958Z"
+   },
+   "playoffs": null,
+   "games": [
+    {
+     "id": "mvbg0ibgvqzco",
+     "stage": "rs",
+     "home": "ryan",
+     "away": "jarvis",
+     "hs": 0,
+     "as": 2,
+     "result": "REG",
+     "playedAt": "2026-10-16",
+     "note": "Opening Day BTA",
+     "goals": {
+      "h": [],
+      "a": [
+       "Lizotte",
+       "Kindel"
+      ]
+     },
+     "assists": {
+      "h": [],
+      "a": [
+       [
+        "Dewar"
+       ],
+       [
+        "Korczak",
+        "Silovs"
+       ]
+      ]
+     },
+     "goalies": {
+      "h": "Andersen",
+      "a": "Silovs"
+     },
+     "saves": {
+      "h": 18,
+      "a": 12
+     },
+     "loggedBy": "ryan",
+     "createdAt": "2026-10-16T20:51:28.060Z",
+     "fixture": "ryan>jarvis#0",
+     "hab": "EDM",
+     "aab": "PIT",
+     "comeback": 0,
+     "hovr": 88,
+     "aovr": 86,
+     "htier": 2,
+     "atier": 1,
+     "hpow": 94,
+     "apow": 95,
+     "editedBy": "ryan",
+     "editedAt": "2026-10-16T20:53:31.105Z"
+    },
+    {
+     "id": "mvbo0wjumucs7",
+     "stage": "rs",
+     "home": "graham",
+     "away": "freakas",
+     "hs": 0,
+     "as": 2,
+     "result": "REG",
+     "playedAt": "2026-10-16",
+     "note": "",
+     "goals": {
+      "h": [],
+      "a": [
+       "Guentzel",
+       "Kucherov"
+      ]
+     },
+     "assists": {
+      "h": [],
+      "a": [
+       [
+        "Point"
+       ],
+       []
+      ]
+     },
+     "goalies": {
+      "h": "Markstrom",
+      "a": "Vasilevskiy"
+     },
+     "saves": {
+      "h": 17,
+      "a": 16
+     },
+     "loggedBy": "freakas",
+     "createdAt": "2026-10-17T00:35:43.434Z",
+     "fixture": "graham>freakas#0",
+     "hab": "FLA",
+     "aab": "TBL",
+     "comeback": 0,
+     "hovr": 86,
+     "aovr": 90,
+     "htier": 3,
+     "atier": 3,
+     "hpow": 89,
+     "apow": 93
+    },
+    {
+     "id": "mvfxtt6r9q97y",
+     "stage": "rs",
+     "home": "mains",
+     "away": "gio",
+     "hs": 4,
+     "as": 3,
+     "result": "REG",
+     "playedAt": "2026-10-19",
+     "note": "Down 3-1 in the 3rd",
+     "goals": {
+      "h": [
+       "Hintz",
+       "Robertson",
+       "Bichsel",
+       "Hryckowian"
+      ],
+      "a": [
+       "Ovechkin",
+       "Strome",
+       "Protas"
+      ]
+     },
+     "assists": {
+      "h": [
+       [
+        "Steel",
+        "Robertson"
+       ],
+       [
+        "Steel",
+        "Myers"
+       ],
+       [
+        "Seguin",
+        "Lundkvist"
+       ],
+       [
+        "Kiviranta"
+       ]
+      ],
+      "a": [
+       [
+        "Jenner"
+       ],
+       [
+        "Wilson"
+       ],
+       []
+      ]
+     },
+     "goalies": {
+      "h": "Oettinger",
+      "a": "Thompson"
+     },
+     "saves": {
+      "h": 20,
+      "a": 9
+     },
+     "loggedBy": "jarvis",
+     "createdAt": "2026-10-20T00:21:13.347Z",
+     "fixture": "mains>gio#0",
+     "hab": "DAL",
+     "aab": "WSH",
+     "comeback": 2,
+     "hovr": 89,
+     "aovr": 87,
+     "htier": 4,
+     "atier": 2,
+     "hpow": 89,
+     "apow": 93
+    },
+    {
+     "id": "mvfyndt0ltl25",
+     "stage": "rs",
+     "home": "freakas",
+     "away": "mains",
+     "hs": 1,
+     "as": 0,
+     "result": "SO",
+     "playedAt": "2026-10-19",
+     "note": "",
+     "goals": {
+      "h": [
+       ""
+      ],
+      "a": []
+     },
+     "assists": {
+      "h": [],
+      "a": []
+     },
+     "goalies": {
+      "h": "Vasilevskiy",
+      "a": "Oettinger"
+     },
+     "saves": {
+      "h": 21,
+      "a": 14
+     },
+     "loggedBy": "jarvis",
+     "createdAt": "2026-10-20T00:44:13.092Z",
+     "fixture": "freakas>mains#0",
+     "hab": "TBL",
+     "aab": "DAL",
+     "comeback": 0,
+     "hovr": 90,
+     "aovr": 89,
+     "htier": 3,
+     "atier": 4,
+     "hpow": 93,
+     "apow": 89
+    },
+    {
+     "id": "mvg63ycbwrlnd",
+     "stage": "rs",
+     "home": "freakas",
+     "away": "gio",
+     "hs": 2,
+     "as": 0,
+     "result": "REG",
+     "playedAt": "2026-10-19",
+     "note": "",
+     "goals": {
+      "h": [
+       "Point",
+       "Girgensons"
+      ],
+      "a": []
+     },
+     "assists": {
+      "h": [
+       [
+        "D\u2019Astous"
+       ],
+       []
+      ],
+      "a": []
+     },
+     "goalies": {
+      "h": "Vasilevskiy",
+      "a": "Thompson"
+     },
+     "saves": {
+      "h": 20,
+      "a": 10
+     },
+     "loggedBy": "jarvis",
+     "createdAt": "2026-10-20T04:13:03.515Z",
+     "fixture": "freakas>gio#0",
+     "hab": "TBL",
+     "aab": "WSH",
+     "comeback": 0,
+     "hovr": 90,
+     "aovr": 87,
+     "htier": 3,
+     "atier": 2,
+     "hpow": 93,
+     "apow": 93,
+     "editedBy": "jarvis",
+     "editedAt": "2026-10-20T04:14:58.614Z"
+    },
+    {
+     "id": "mvgyt991k6p66",
+     "stage": "rs",
+     "home": "gio",
+     "away": "ryan",
+     "hs": 1,
+     "as": 4,
+     "result": "REG",
+     "playedAt": "2026-10-20",
+     "note": "Logan Thompson Benched",
+     "goals": {
+      "h": [
+       "Kyrou"
+      ],
+      "a": [
+       "McDavid",
+       "McDavid",
+       "Janmark",
+       "Dickinson"
+      ]
+     },
+     "assists": {
+      "h": [
+       [
+        "Potas"
+       ]
+      ],
+      "a": [
+       [
+        "Janmark",
+        "Savoie"
+       ],
+       [
+        "Kapanen"
+       ],
+       [
+        "Hymin"
+       ],
+       [
+        "Podkolzin"
+       ]
+      ]
+     },
+     "goalies": {
+      "h": "Thompson",
+      "a": "Andersen"
+     },
+     "saves": {
+      "h": 14,
+      "a": 18
+     },
+     "loggedBy": "ryan",
+     "createdAt": "2026-10-20T17:36:33.301Z",
+     "fixture": "gio>ryan#0",
+     "hab": "WSH",
+     "aab": "EDM",
+     "comeback": 0,
+     "hovr": 87,
+     "aovr": 88,
+     "htier": 2,
+     "atier": 2,
+     "hpow": 93,
+     "apow": 94
+    },
+    {
+     "id": "mvh658vh6g4tv",
+     "stage": "rs",
+     "home": "graham",
+     "away": "mains",
+     "hs": 4,
+     "as": 3,
+     "result": "REG",
+     "playedAt": "2026-10-20",
+     "note": "",
+     "goals": {
+      "h": [
+       "M. Tkachuk",
+       "R. Gudas",
+       "J. Gadjovich",
+       "Forsling"
+      ],
+      "a": [
+       "J. Benn",
+       "J. Benn",
+       "R. Hintz"
+      ]
+     },
+     "assists": {
+      "h": [
+       [
+        "E. Luostarinen"
+       ],
+       [
+        "S.jones",
+        "J. Gadjovich"
+       ],
+       [],
+       [
+        "L. Eller",
+        "Ekblad"
+       ]
+      ],
+      "a": [
+       [
+        "Steel"
+       ],
+       [
+        "Steel"
+       ],
+       []
+      ]
+     },
+     "goalies": {
+      "h": "Markstrom",
+      "a": "Oettinger"
+     },
+     "saves": {
+      "h": 22,
+      "a": 9
+     },
+     "loggedBy": "graham",
+     "createdAt": "2026-10-20T21:01:49.997Z",
+     "fixture": "graham>mains#0",
+     "hab": "FLA",
+     "aab": "DAL",
+     "comeback": 1,
+     "hovr": 86,
+     "aovr": 89,
+     "htier": 3,
+     "atier": 4,
+     "hpow": 89,
+     "apow": 89
+    },
+    {
+     "id": "mvh8f6n0c3fde",
+     "stage": "rs",
+     "home": "ryan",
+     "away": "graham",
+     "hs": 1,
+     "as": 2,
+     "result": "OT",
+     "playedAt": "2026-10-20",
+     "note": "",
+     "goals": {
+      "h": [
+       "R. Shea"
+      ],
+      "a": [
+       "A.Barkov",
+       "J. Gadjovich"
+      ]
+     },
+     "assists": {
+      "h": [
+       [
+        "R. Nugent-Hopkins",
+        "S. Mukhamadullin"
+       ]
+      ],
+      "a": [
+       [
+        "L. Eller",
+        "J. Gadjovich"
+       ],
+       [
+        "S. Reinhart"
+       ]
+      ]
+     },
+     "goalies": {
+      "h": "Andersen",
+      "a": "Markstrom"
+     },
+     "saves": {
+      "h": 20,
+      "a": 26
+     },
+     "loggedBy": "graham",
+     "createdAt": "2026-10-20T22:05:32.892Z",
+     "fixture": "ryan>graham#0",
+     "hab": "EDM",
+     "aab": "FLA",
+     "comeback": 0,
+     "hovr": 88,
+     "aovr": 86,
+     "htier": 2,
+     "atier": 3,
+     "hpow": 94,
+     "apow": 89,
+     "editedBy": "ryan",
+     "editedAt": "2026-10-21T02:12:59.741Z"
+    },
+    {
+     "id": "mvhcmozkaj2g6",
+     "stage": "rs",
+     "home": "jamie",
+     "away": "aj",
+     "hs": 2,
+     "as": 0,
+     "result": "REG",
+     "playedAt": "2026-10-20",
+     "note": "",
+     "goals": {
+      "h": [
+       "Eklund",
+       "Palmieri"
+      ],
+      "a": []
+     },
+     "assists": {
+      "h": [
+       [
+        "Pelech"
+       ],
+       [
+        "Heineman"
+       ]
+      ],
+      "a": []
+     },
+     "goalies": {
+      "h": "Sorokin",
+      "a": "Wedgewood"
+     },
+     "saves": {
+      "h": 13,
+      "a": 12
+     },
+     "loggedBy": "jamie",
+     "createdAt": "2026-10-21T00:03:21.728Z",
+     "fixture": "jamie>aj#0",
+     "hab": "NYI",
+     "aab": "COL",
+     "comeback": 0,
+     "hovr": 89,
+     "aovr": 88,
+     "htier": 1,
+     "atier": 4,
+     "hpow": 98,
+     "apow": 88
+    },
+    {
+     "id": "mvhdfsd4ved3l",
+     "stage": "rs",
+     "home": "aj",
+     "away": "graham",
+     "hs": 2,
+     "as": 1,
+     "result": "SO",
+     "playedAt": "2026-10-20",
+     "note": "",
+     "goals": {
+      "h": [
+       "Kulak",
+       ""
+      ],
+      "a": [
+       "Barkov"
+      ]
+     },
+     "assists": {
+      "h": [
+       [
+        "Schwartz",
+        "Burns"
+       ],
+       []
+      ],
+      "a": []
+     },
+     "goalies": {
+      "h": "Wedgewood",
+      "a": "Markstrom"
+     },
+     "saves": {
+      "h": 18,
+      "a": 1
+     },
+     "loggedBy": "jarvis",
+     "createdAt": "2026-10-21T00:25:59.128Z",
+     "fixture": "aj>graham#0",
+     "hab": "COL",
+     "aab": "FLA",
+     "comeback": 0,
+     "hovr": 88,
+     "aovr": 86,
+     "htier": 4,
+     "atier": 3,
+     "hpow": 88,
+     "apow": 89
+    },
+    {
+     "id": "mvhe65i8wa9il",
+     "stage": "rs",
+     "home": "jarvis",
+     "away": "jamie",
+     "hs": 3,
+     "as": 2,
+     "result": "REG",
+     "playedAt": "2026-10-20",
+     "note": "",
+     "goals": {
+      "h": [
+       "Carlile",
+       "Van Riemsdyk",
+       "Robertson"
+      ],
+      "a": [
+       "Eklund",
+       "Eklund"
+      ]
+     },
+     "assists": {
+      "h": [
+       [
+        "Malkin",
+        "Karlsson"
+       ],
+       [
+        "Chinakov",
+        "Novak"
+       ],
+       [
+        "Carlile"
+       ]
+      ],
+      "a": [
+       [
+        "Shenn"
+       ],
+       []
+      ]
+     },
+     "goalies": {
+      "h": "Silovs",
+      "a": "Sorokin"
+     },
+     "saves": {
+      "h": 14,
+      "a": 14
+     },
+     "loggedBy": "aj",
+     "createdAt": "2026-10-21T00:46:29.217Z",
+     "fixture": "jarvis>jamie#0",
+     "hab": "PIT",
+     "aab": "NYI",
+     "comeback": 0,
+     "hovr": 86,
+     "aovr": 89,
+     "htier": 1,
+     "atier": 1,
+     "hpow": 95,
+     "apow": 98
+    },
+    {
+     "id": "mvhewtroxl72c",
+     "stage": "rs",
+     "home": "jarvis",
+     "away": "aj",
+     "hs": 4,
+     "as": 0,
+     "result": "REG",
+     "playedAt": "2026-10-20",
+     "note": "",
+     "goals": {
+      "h": [
+       "Crosby",
+       "Crosby",
+       "Kindel",
+       "Kuzmenko"
+      ],
+      "a": []
+     },
+     "assists": {
+      "h": [
+       [
+        "Girard",
+        "Karlsson"
+       ],
+       [
+        "Girard",
+        "Van Riemsdysk"
+       ],
+       [
+        "Kindell",
+        "Robertson"
+       ],
+       [
+        "Lapierre",
+        "Carlile"
+       ]
+      ],
+      "a": []
+     },
+     "goalies": {
+      "h": "Silovs",
+      "a": "Wedgewood"
+     },
+     "saves": {
+      "h": 9,
+      "a": 7
+     },
+     "loggedBy": "jarvis",
+     "createdAt": "2026-10-21T01:07:13.717Z",
+     "fixture": "jarvis>aj#0",
+     "hab": "PIT",
+     "aab": "COL",
+     "comeback": 0,
+     "hovr": 86,
+     "aovr": 88,
+     "htier": 1,
+     "atier": 4,
+     "hpow": 95,
+     "apow": 88,
+     "editedBy": "jarvis",
+     "editedAt": "2026-10-21T01:31:17.177Z"
+    },
+    {
+     "id": "mvhfmbiy2a1n8",
+     "stage": "rs",
+     "home": "aj",
+     "away": "freakas",
+     "hs": 0,
+     "as": 2,
+     "result": "REG",
+     "playedAt": "2026-10-20",
+     "note": "",
+     "goals": {
+      "h": [],
+      "a": [
+       "Girgensons",
+       "Goncalves"
+      ]
+     },
+     "assists": {
+      "h": [],
+      "a": [
+       [
+        "Kucherov"
+       ],
+       [
+        "Mikheyev"
+       ]
+      ]
+     },
+     "goalies": {
+      "h": "Wedgewood",
+      "a": "Vasilevskiy"
+     },
+     "saves": {
+      "h": 12,
+      "a": 14
+     },
+     "loggedBy": "jarvis",
+     "createdAt": "2026-10-21T01:27:03.130Z",
+     "fixture": "aj>freakas#0",
+     "hab": "COL",
+     "aab": "TBL",
+     "comeback": 0,
+     "hovr": 88,
+     "aovr": 90,
+     "htier": 4,
+     "atier": 3,
+     "hpow": 88,
+     "apow": 93
+    },
+    {
+     "id": "mvhgd0m808ckw",
+     "stage": "rs",
+     "home": "jamie",
+     "away": "graham",
+     "hs": 2,
+     "as": 1,
+     "result": "REG",
+     "playedAt": "2026-10-20",
+     "note": "",
+     "goals": {
+      "h": [
+       "Eklund",
+       "Pulock"
+      ],
+      "a": [
+       "M. Tkachuk"
+      ]
+     },
+     "assists": {
+      "h": [
+       [
+        "Palat"
+       ],
+       [
+        "Pelech"
+       ]
+      ],
+      "a": [
+       [
+        "Bennett"
+       ]
+      ]
+     },
+     "goalies": {
+      "h": "Sorokin",
+      "a": "Markstrom"
+     },
+     "saves": {
+      "h": 11,
+      "a": 18
+     },
+     "loggedBy": "jamie",
+     "createdAt": "2026-10-21T01:47:48.704Z",
+     "fixture": "jamie>graham#0",
+     "hab": "NYI",
+     "aab": "FLA",
+     "comeback": 0,
+     "hovr": 89,
+     "aovr": 86,
+     "htier": 1,
+     "atier": 3,
+     "hpow": 98,
+     "apow": 89
+    },
+    {
+     "id": "mvhibo9xvywto",
+     "stage": "rs",
+     "home": "ryan",
+     "away": "jamie",
+     "hs": 4,
+     "as": 1,
+     "result": "REG",
+     "playedAt": "2026-10-20",
+     "note": "",
+     "goals": {
+      "h": [
+       "Murphy",
+       "McDavid",
+       "Frederic",
+       "Mukhamadullin"
+      ],
+      "a": [
+       "DeAngelo"
+      ]
+     },
+     "assists": {
+      "h": [
+       [
+        "Ekholm"
+       ],
+       [
+        "Hyman"
+       ],
+       [
+        "Samanski"
+       ],
+       []
+      ],
+      "a": [
+       [
+        "Horvat"
+       ]
+      ]
+     },
+     "goalies": {
+      "h": "Andersen",
+      "a": "Sorokin"
+     },
+     "saves": {
+      "h": 10,
+      "a": 20
+     },
+     "loggedBy": "ryan",
+     "createdAt": "2026-10-21T02:42:45.285Z",
+     "fixture": "ryan>jamie#0",
+     "hab": "EDM",
+     "aab": "NYI",
+     "comeback": 0,
+     "hovr": 88,
+     "aovr": 89,
+     "htier": 2,
+     "atier": 1,
+     "hpow": 94,
+     "apow": 98
+    },
+    {
+     "id": "mvig484qcnou6",
+     "stage": "rs",
+     "home": "gio",
+     "away": "jarvis",
+     "hs": 0,
+     "as": 1,
+     "result": "OT",
+     "playedAt": "2026-10-21",
+     "note": "",
+     "goals": {
+      "h": [],
+      "a": [
+       "Lizotte"
+      ]
+     },
+     "assists": {
+      "h": [],
+      "a": [
+       [
+        "Letang",
+        "Malkin"
+       ]
+      ]
+     },
+     "goalies": {
+      "h": "Thompson",
+      "a": "Silovs"
+     },
+     "saves": {
+      "h": 14,
+      "a": 19
+     },
+     "loggedBy": "jarvis",
+     "createdAt": "2026-10-21T18:28:44.714Z",
+     "fixture": "gio>jarvis#0",
+     "hab": "WSH",
+     "aab": "PIT",
+     "comeback": 0,
+     "hovr": 87,
+     "aovr": 86,
+     "htier": 2,
+     "atier": 1,
+     "hpow": 93,
+     "apow": 95
+    },
+    {
+     "id": "mviuu831s16rb",
+     "stage": "rs",
+     "home": "jamie",
+     "away": "freakas",
+     "hs": 2,
+     "as": 1,
+     "result": "REG",
+     "playedAt": "2026-10-21",
+     "note": "",
+     "goals": {
+      "h": [
+       "Duclair",
+       "Schaefer"
+      ],
+      "a": [
+       "Girgensons"
+      ]
+     },
+     "assists": {
+      "h": [
+       [
+        "Holmstrom"
+       ],
+       [
+        "Horvat",
+        "Pelech"
+       ]
+      ],
+      "a": [
+       [
+        "Cernak",
+        "Mikheyev"
+       ]
+      ]
+     },
+     "goalies": {
+      "h": "Sorokin",
+      "a": "Vasilevskiy"
+     },
+     "saves": {
+      "h": 7,
+      "a": 33
+     },
+     "loggedBy": "jamie",
+     "createdAt": "2026-10-22T01:20:52.333Z",
+     "fixture": "jamie>freakas#0",
+     "hab": "NYI",
+     "aab": "TBL",
+     "comeback": 1,
+     "hovr": 89,
+     "aovr": 90,
+     "htier": 1,
+     "atier": 3,
+     "hpow": 98,
+     "apow": 93
+    }
+   ],
+   "mvpVotes": {},
+   "lotteryRuns": [
+    {
+     "at": "2026-10-14T18:59:44.126Z",
+     "by": "ryan",
+     "tiers": {
+      "ryan": 2,
+      "jarvis": 1,
+      "jamie": 1,
+      "aj": 4,
+      "graham": 3,
+      "freakas": 3,
+      "mains": 4,
+      "gio": 2
+     },
+     "balls": {
+      "1": 8,
+      "2": 15,
+      "3": 25,
+      "4": 40
+     },
+     "draws": 3,
+     "order": [
+      "aj",
+      "freakas",
+      "ryan",
+      "mains",
+      "graham",
+      "gio",
+      "jarvis",
+      "jamie"
+     ],
+     "lotteryPicks": 3,
+     "firstOdds": {
+      "ryan": 0.08522727272727272,
+      "jarvis": 0.045454545454545456,
+      "jamie": 0.045454545454545456,
+      "aj": 0.22727272727272727,
+      "graham": 0.14204545454545456,
+      "freakas": 0.14204545454545456,
+      "mains": 0.22727272727272727,
+      "gio": 0.08522727272727272
+     },
+     "revealedAt": "2026-10-14T19:01:42.916Z"
+    }
+   ],
+   "news": [
+    {
+     "id": "ncvd4fyqexz",
+     "at": "2026-10-14T21:58:36.000Z",
+     "by": "ryan",
+     "kind": "preseason",
+     "title": "Gio is the sneaky pick to win it all",
+     "body": "Nobody's talking about gio, and that's exactly how gio likes it. Quiet camp, no hype, just reps. Every year there's a team that sneaks up on the league and walks out with the hardware. Put a loonie on gio now while the odds are long. You'll thank us in the spring."
+    },
+    {
+     "id": "nu19cq4izi3",
+     "at": "2026-10-14T21:58:37.000Z",
+     "by": "ryan",
+     "kind": "preseason",
+     "title": "AJ feels overlooked, and that's dangerous",
+     "body": "Word from camp is aj has been reading every preview, every power ranking and every group chat, and his name isn't in any of them. He's taking it personally. Nothing scarier than a guy with the #1 pick and a chip on his shoulder the size of a Zamboni."
+    },
+    {
+     "id": "nu3u4fppklz",
+     "at": "2026-10-14T21:58:38.000Z",
+     "by": "ryan",
+     "kind": "preseason",
+     "title": "Freakas has been in the lab all summer",
+     "body": "Sources say freakas hasn't seen daylight since the end of last season. Blinds down, controller in hand, running the same breakout until the muscle memory is permanent. Rumour is he's got a dangle nobody's seen yet. The rest of the league has been warned."
+    },
+    {
+     "id": "nfjk834uwno",
+     "at": "2026-10-14T21:58:39.000Z",
+     "by": "ryan",
+     "kind": "chirp",
+     "title": "sertl has been brutal in preseason",
+     "body": "We've seen a lot of preseason hockey, but sertl looks like he's playing with oven mitts on. Missed open nets, passes to nobody, and a defensive game best described as optional. Training camp is supposed to shake the rust off, not add more. Somebody check if he's holding the controller upside down."
+    },
+    {
+     "id": "n7qsplj7cg9",
+     "at": "2026-10-14T22:00:50.000Z",
+     "by": "ryan",
+     "kind": "chirp",
+     "title": "Make a Wish Mains has to prove he belongs in this league",
+     "body": "Every league has one guy everybody's quietly wondering about, and this year it's Make a Wish Mains. Scouts are split on whether he's a real player or just someone who wandered into the rink looking for the washroom. The puck drops soon. Time to show he's more than a feel-good story."
+    }
+   ],
+   "adjust": {}
+  }
+ ],
  "mvpVotes": {},
  "gamesPer": 12,
  "playoffSpots": 2,
- "lotteryRuns": [
-  {
-   "at": "2026-10-14T18:59:44.126Z",
-   "by": "ryan",
-   "tiers": {
-    "ryan": 2,
-    "jarvis": 1,
-    "jamie": 1,
-    "aj": 4,
-    "graham": 3,
-    "freakas": 3,
-    "mains": 4,
-    "gio": 2
-   },
-   "balls": {
-    "1": 8,
-    "2": 15,
-    "3": 25,
-    "4": 40
-   },
-   "draws": 3,
-   "order": [
-    "aj",
-    "freakas",
-    "ryan",
-    "mains",
-    "graham",
-    "gio",
-    "jarvis",
-    "jamie"
-   ],
-   "lotteryPicks": 3,
-   "firstOdds": {
-    "ryan": 0.08522727272727272,
-    "jarvis": 0.045454545454545456,
-    "jamie": 0.045454545454545456,
-    "aj": 0.22727272727272727,
-    "graham": 0.14204545454545456,
-    "freakas": 0.14204545454545456,
-    "mains": 0.22727272727272727,
-    "gio": 0.08522727272727272
-   },
-   "revealedAt": "2026-10-14T19:01:42.916Z"
-  }
- ],
+ "lotteryRuns": [],
  "lottery": {
   "balls": {
    "1": 8,
@@ -1173,46 +1207,6 @@
   "draws": 3
  },
  "lotteryLive": null,
- "news": [
-  {
-   "id": "ncvd4fyqexz",
-   "at": "2026-10-14T21:58:36.000Z",
-   "by": "ryan",
-   "kind": "preseason",
-   "title": "Gio is the sneaky pick to win it all",
-   "body": "Nobody's talking about gio, and that's exactly how gio likes it. Quiet camp, no hype, just reps. Every year there's a team that sneaks up on the league and walks out with the hardware. Put a loonie on gio now while the odds are long. You'll thank us in the spring."
-  },
-  {
-   "id": "nu19cq4izi3",
-   "at": "2026-10-14T21:58:37.000Z",
-   "by": "ryan",
-   "kind": "preseason",
-   "title": "AJ feels overlooked, and that's dangerous",
-   "body": "Word from camp is aj has been reading every preview, every power ranking and every group chat, and his name isn't in any of them. He's taking it personally. Nothing scarier than a guy with the #1 pick and a chip on his shoulder the size of a Zamboni."
-  },
-  {
-   "id": "nu3u4fppklz",
-   "at": "2026-10-14T21:58:38.000Z",
-   "by": "ryan",
-   "kind": "preseason",
-   "title": "Freakas has been in the lab all summer",
-   "body": "Sources say freakas hasn't seen daylight since the end of last season. Blinds down, controller in hand, running the same breakout until the muscle memory is permanent. Rumour is he's got a dangle nobody's seen yet. The rest of the league has been warned."
-  },
-  {
-   "id": "nfjk834uwno",
-   "at": "2026-10-14T21:58:39.000Z",
-   "by": "ryan",
-   "kind": "chirp",
-   "title": "sertl has been brutal in preseason",
-   "body": "We've seen a lot of preseason hockey, but sertl looks like he's playing with oven mitts on. Missed open nets, passes to nobody, and a defensive game best described as optional. Training camp is supposed to shake the rust off, not add more. Somebody check if he's holding the controller upside down."
-  },
-  {
-   "id": "n7qsplj7cg9",
-   "at": "2026-10-14T22:00:50.000Z",
-   "by": "ryan",
-   "kind": "chirp",
-   "title": "Make a Wish Mains has to prove he belongs in this league",
-   "body": "Every league has one guy everybody's quietly wondering about, and this year it's Make a Wish Mains. Scouts are split on whether he's a real player or just someone who wandered into the rink looking for the washroom. The puck drops soon. Time to show he's more than a feel-good story."
-  }
- ]
+ "news": [],
+ "adjust": {}
 }
