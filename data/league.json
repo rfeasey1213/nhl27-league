@@ -21,7 +21,7 @@
   },
   {
    "u": "graham",
-   "team": "",
+   "team": "New Jersey Devils",
    "host": false
   },
   {
@@ -90,15 +90,17 @@
   ],
   "picks": {
    "jarvis": "OTT",
-   "jamie": "MIN"
+   "jamie": "MIN",
+   "graham": "NJD"
   },
   "pickAt": {
    "jarvis": "2026-12-09T00:55:40.898Z",
-   "jamie": "2026-12-09T00:56:01.218Z"
+   "jamie": "2026-12-09T00:56:01.218Z",
+   "graham": "2026-12-09T00:56:21.538Z"
   },
   "auto": {},
   "startedAt": "2026-12-09T00:55:05.981Z",
-  "clockAt": "2026-12-09T00:56:01.218Z",
+  "clockAt": "2026-12-09T00:56:21.538Z",
   "paused": null
  },
  "archive": [
