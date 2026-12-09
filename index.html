@@ -686,6 +686,9 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;back
           <div class="field"><label for="g-season">Season</label><input id="g-season" maxlength="30"></div>
         </div>
         <div class="row">
+          <div class="field"><label for="g-conf">League layout</label><select id="g-conf"><option value="one">One conference (single standings table)</option><option value="two">Two divisions</option></select></div>
+        </div>
+        <div class="row" id="g-divrow">
           <div class="field"><label for="g-divA">Division 1 name</label><input id="g-divA" maxlength="24"></div>
           <div class="field"><label for="g-divB">Division 2 name</label><input id="g-divB" maxlength="24"></div>
         </div>
@@ -875,7 +878,7 @@ const BO_CHOICES=[1,3,5,7];
 function poSettings(L){
   const s=L.poSettings||{},bo=s.bo||{};
   const pick=(v,d)=>BO_CHOICES.includes(+v)?+v:d;
-  return{format:s.format==="league"?"league":"div",spots:parseInt(s.spots??L.playoffSpots,10)||(s.format==="league"?4:2),
+  return{format:L.oneConf||s.format==="league"?"league":"div",spots:parseInt(s.spots??L.playoffSpots,10)||(s.format==="league"?4:2),
     bo:{first:pick(bo.first,3),later:pick(bo.later,3),final:pick(bo.final,3)},
     pattern:s.pattern==="nhl"?"nhl":"alt",allowSO:!!s.allowSO,auto:s.auto!==false};
 }
@@ -988,6 +991,7 @@ function takenBy(L){const m={};if(L.draft)for(const[u,t]of Object.entries(L.draf
    total strength (team rating + preseason tier bonus) is closest is chosen, with a little randomness
    among near-equal options so reshuffles still vary. */
 function assignDivisions(L,rand=Math.random){
+  if(L.oneConf){for(const p of L.players)delete p.div;return}
   const run=(L.lotteryRuns||[]).at(-1),ratings=(typeof S!=="undefined"&&S.ratings?.teams)||{};
   const tierOf_=p=>run?.tiers?.[p.u]||tierOf(p),pow=p=>gamePower(ratings[L.draft?.picks?.[p.u]]?.ovr??null,tierOf_(p));
   const groups=[1,2,3,4].map(t=>L.players.filter(p=>tierOf_(p)===t)).filter(g=>g.length);
@@ -1496,7 +1500,7 @@ function renderStandings(L){
   if(!table.length){st.append(h("div",{class:"empty"},h("b",{},"No players yet"),"The host adds players on the Players tab."));return}
   const hasDivs=L.players.some(p=>p.div);
   if(!hasDivs){
-    if(L.phase==="setup"||L.phase==="draft")st.append(h("p",{class:"hint"},"Divisions are set randomly when the draft finishes."));
+    if(!L.oneConf&&(L.phase==="setup"||L.phase==="draft"))st.append(h("p",{class:"hint"},"Divisions are set randomly when the draft finishes."));
     st.append(standingsTable(L,table));return;
   }
   const lg=L.playoffs&&poCfg(L.playoffs).format==="league";
@@ -1703,6 +1707,8 @@ function renderPlayers(L,br){
   $("add-wrap").hidden=L.phase!=="setup";
   if(host){
     for(const[id,val]of[["g-name",L.name||""],["g-season",L.season||""],["g-divA",divName(L,"A")],["g-divB",divName(L,"B")]])if(document.activeElement!==$(id))$(id).value=val;
+    if(document.activeElement!==$("g-conf"))$("g-conf").value=L.oneConf?"one":"two";
+    $("g-divrow").hidden=!!L.oneConf;$("g-conf").disabled=rsGames(L).length>0||L.phase==="playoffs";
     const gs=$("g-games");
     if(document.activeElement!==gs){gs.replaceChildren(...Array.from({length:20},(_,i)=>(i+1)*2).map(v=>h("option",{value:v},v+" games ("+v/2+" home, "+v/2+" away)")));gs.value=String(gamesPer(L))}
     gs.disabled=!(L.phase==="setup"||L.phase==="draft");
@@ -1721,12 +1727,12 @@ function fillSpots(L,format,keep){
 function renderPoForm(L){
   const c=poSettings(L),f=$("po-form");if(f.contains(document.activeElement))return;
   const boOpts=()=>BO_CHOICES.map(v=>h("option",{value:v},v===1?"Single game":"Best of "+v));
-  $("po-format").value=c.format;fillSpots(L,c.format,c.spots);
+  $("po-format").value=c.format;fillSpots(L,c.format,c.spots);$("po-format").title=L.oneConf?"One conference always uses a league-wide bracket":"";
   for(const[id,v]of[["po-bo1",c.bo.first],["po-bo2",c.bo.later],["po-bo3",c.bo.final]]){$(id).replaceChildren(...boOpts());$(id).value=String(v)}
   $("po-pattern").value=c.pattern;$("po-so").value=c.allowSO?"1":"0";$("po-auto").value=c.auto?"1":"0";
   const locked=L.phase==="playoffs";
-  for(const el of f.querySelectorAll("select,button"))el.disabled=locked;
-  $("po-hint").textContent=locked?"These are locked while the playoffs are running. Changes apply from next season's playoffs.":`Current format: ${poSummary(c,playoffSpots(L))}. If a division has fewer players than the spots, everyone in it qualifies.`;
+  for(const el of f.querySelectorAll("select,button"))el.disabled=locked;if(L.oneConf)$("po-format").disabled=true;
+  $("po-hint").textContent=locked?"These are locked while the playoffs are running. Changes apply from next season's playoffs.":`Current format: ${poSummary(c,playoffSpots(L))}.${L.oneConf?"":" If a division has fewer players than the spots, everyone in it qualifies."}`;
 }
 function renderSeasonCtl(L,br){
   const c=$("season-ctl");c.replaceChildren();
@@ -1741,7 +1747,7 @@ function renderSeasonCtl(L,br){
     c.append(h("p",{class:"hint"},`Regular season: ${rsN} of ${total} games played. Playoffs: ${poSummary(pc,playoffSpots(L))}. ${pc.auto?"They start automatically after the last game.":"Start them here when you're ready."} Change the format under Playoff settings.`));
     c.append(h("button",{class:"btn",type:"button",onclick:ev=>twoTap(ev.currentTarget,left?`Tap again: ${left} game${left>1?"s":""} still unplayed`:"Tap again to start",()=>startPlayoffs())},"Start playoffs now"));
     if(!rsN)c.append(h("div",{class:"row"},
-      h("button",{class:"btn ghost",type:"button",onclick:ev=>twoTap(ev.currentTarget,"Tap again to reshuffle",()=>mutate("Reshuffle divisions",X=>{if(rsGames(X).length)throw new Error("Games have been played; divisions are locked.");assignDivisions(X)}))},"Reshuffle divisions"),
+      L.oneConf?null:h("button",{class:"btn ghost",type:"button",onclick:ev=>twoTap(ev.currentTarget,"Tap again to reshuffle",()=>mutate("Reshuffle divisions",X=>{if(rsGames(X).length)throw new Error("Games have been played; divisions are locked.");assignDivisions(X)}))},"Reshuffle divisions"),
       h("button",{class:"btn ghost",type:"button",onclick:ev=>twoTap(ev.currentTarget,"Tap again to redo the draft",()=>mutate("Redo draft",X=>{if(rsGames(X).length)throw new Error("Games have been played.");X.phase="setup";X.draft=null;for(const q of X.players){q.team="";delete q.div}}))},"Redo draft")));
   }else if(L.phase==="playoffs"){
     if(br?.champion)c.append(h("p",{class:"hint"},`${br.champion} won ${L.season||"the season"}. Starting ${nextSeasonName(L.season)} saves every game, the standings, draft and bracket to the archive, then opens a new draft. Players and passwords stay.`));
@@ -2057,7 +2063,7 @@ function renderCommish(L){
   const rows=L.players.map(p=>{const ab=L.draft?.picks?.[p.u]||"";const adj=L.adjust?.[p.u]||{};
     return h("tr",{},h("td",{class:"l"},P(p.u)),
       h("td",{class:"l"},h("select",{id:"cm-team-"+p.u,"aria-label":"Team for "+p.u,disabled:!draftDone},teamOpts(ab))),
-      h("td",{class:"l"},h("select",{id:"cm-div-"+p.u,"aria-label":"Division for "+p.u},[h("option",{value:""},"–"),h("option",{value:"A",selected:p.div==="A"},divName(L,"A")),h("option",{value:"B",selected:p.div==="B"},divName(L,"B"))])),
+      h("td",{class:"l"},h("select",{id:"cm-div-"+p.u,"aria-label":"Division for "+p.u,disabled:!!L.oneConf},[h("option",{value:""},"–"),h("option",{value:"A",selected:p.div==="A"},divName(L,"A")),h("option",{value:"B",selected:p.div==="B"},divName(L,"B"))])),
       h("td",{class:"l"},h("select",{id:"cm-tier-"+p.u,"aria-label":"Tier for "+p.u},[1,2,3,4].map(t=>h("option",{value:t,selected:t===tierOf(p)},"Tier "+t)))),
       h("td",{},h("input",{id:"cm-adj-"+p.u,type:"number",min:"-99",max:"99",value:adj.pts||0,"aria-label":"Point adjustment for "+p.u,style:"width:72px"})),
       h("td",{class:"l"},h("input",{id:"cm-why-"+p.u,maxlength:"60",value:adj.reason||"",placeholder:"Reason","aria-label":"Reason for "+p.u})),
@@ -2070,7 +2076,7 @@ function renderCommish(L){
         const ab=$("cm-team-"+q.u)?.value||"",dv=$("cm-div-"+q.u)?.value||"",tr=parseInt($("cm-tier-"+q.u)?.value,10),pts=parseInt($("cm-adj-"+q.u)?.value,10)||0,why=($("cm-why-"+q.u)?.value||"").trim().slice(0,60);
         if(X.draft&&ab){if(used.has(ab))throw new Error(`${TEAM_NAME[ab]} is assigned to both ${used.get(ab)} and ${q.u}.`);used.set(ab,q.u);X.draft.picks[q.u]=ab;q.team=TEAM_NAME[ab]}
         else if(X.draft&&!ab&&X.phase!=="draft"){delete X.draft.picks[q.u];q.team=""}
-        if(dv==="A"||dv==="B")q.div=dv;else if(X.phase==="setup"||X.phase==="draft")delete q.div;
+        if(X.oneConf)delete q.div;else if(dv==="A"||dv==="B")q.div=dv;else if(X.phase==="setup"||X.phase==="draft")delete q.div;
         if(tr>=1&&tr<=4)q.tier=tr;
         X.adjust=X.adjust||{};if(pts||why)X.adjust[q.u]={pts,reason:why};else delete X.adjust[q.u];
         const nk=($("cm-nick-"+q.u)?.value||"").trim().slice(0,30);if(nk)q.nick=nk;else delete q.nick;
@@ -2712,7 +2718,9 @@ $("league-form").addEventListener("submit",async e=>{
   e.preventDefault();const name=$("g-name").value.trim().slice(0,40),season=$("g-season").value.trim().slice(0,30),dA=$("g-divA").value.trim().slice(0,24)||"Division A",dB=$("g-divB").value.trim().slice(0,24)||"Division B";
   if(!name)return;
   const gp=parseInt($("g-games").value,10),tmr=parseInt($("g-timer").value,10);
+  const one=$("g-conf").value==="one";
   try{await mutate("Update league settings",X=>{X.name=name;X.season=season;X.divisions={A:{name:dA},B:{name:dB}};
+    if(!!X.oneConf!==one&&!rsGames(X).length&&X.phase!=="playoffs"){X.oneConf=one;if(one){for(const q of X.players)delete q.div;X.poSettings={...(X.poSettings||{}),format:"league"}}else if(X.phase==="season")assignDivisions(X)}
     if([0,60,90,120,180,300].includes(tmr)){if(X.phase==="draft"&&X.draft&&X.draft.paused==null&&timerSecs(X)!==tmr)X.draft.clockAt=new Date().toISOString();X.draftTimer=tmr}
     if((X.phase==="setup"||X.phase==="draft")&&gp>=2&&gp<=40&&gp%2===0)X.gamesPer=gp});setMsg("league-msg","Saved.","ok")}catch(err){setMsg("league-msg",saveErr(err),"err")}
 });

@@ -7,32 +7,27 @@
   {
    "u": "ryan",
    "team": "Tampa Bay Lightning",
-   "host": true,
-   "div": "B"
+   "host": true
   },
   {
    "u": "jarvis",
    "team": "Ottawa Senators",
-   "host": false,
-   "div": "A"
+   "host": false
   },
   {
    "u": "jamie",
    "team": "Minnesota Wild",
-   "host": false,
-   "div": "A"
+   "host": false
   },
   {
    "u": "graham",
    "team": "New Jersey Devils",
-   "host": false,
-   "div": "A"
+   "host": false
   },
   {
    "u": "freakas",
    "team": "Edmonton Oilers",
-   "host": false,
-   "div": "B"
+   "host": false
   }
  ],
  "auth": {
@@ -441,7 +436,7 @@
      "assists": {
       "h": [
        [
-        "D’Astous"
+        "D\u2019Astous"
        ],
        []
       ],
@@ -1297,5 +1292,18 @@
  },
  "lotteryLive": null,
  "news": [],
- "adjust": {}
+ "adjust": {},
+ "oneConf": true,
+ "poSettings": {
+  "format": "league",
+  "spots": 2,
+  "bo": {
+   "first": 5,
+   "later": 5,
+   "final": 5
+  },
+  "pattern": "alt",
+  "allowSO": false,
+  "auto": true
+ }
 }
