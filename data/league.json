@@ -6,28 +6,33 @@
  "players": [
   {
    "u": "ryan",
-   "team": "",
-   "host": true
+   "team": "Tampa Bay Lightning",
+   "host": true,
+   "div": "B"
   },
   {
    "u": "jarvis",
    "team": "Ottawa Senators",
-   "host": false
+   "host": false,
+   "div": "A"
   },
   {
    "u": "jamie",
    "team": "Minnesota Wild",
-   "host": false
+   "host": false,
+   "div": "A"
   },
   {
    "u": "graham",
    "team": "New Jersey Devils",
-   "host": false
+   "host": false,
+   "div": "A"
   },
   {
    "u": "freakas",
    "team": "Edmonton Oilers",
-   "host": false
+   "host": false,
+   "div": "B"
   }
  ],
  "auth": {
@@ -62,7 +67,7 @@
   "ct": "2iaq8+uah3bh8McHvbjx97BcdMv0/BwTcYKVWUEETmuXNWneScZJo0E6lEUZnVY9SNsHDC+gjnEieLIZjvk2p0fSy7MtWWlmcJqolH37ycYSB0pExnE2lukwEC6K5fuJtD626dKKkN0ECCLTlQ=="
  },
  "games": [],
- "phase": "draft",
+ "phase": "season",
  "history": [],
  "divisions": {
   "A": {
@@ -92,18 +97,21 @@
    "jarvis": "OTT",
    "jamie": "MIN",
    "graham": "NJD",
-   "freakas": "EDM"
+   "freakas": "EDM",
+   "ryan": "TBL"
   },
   "pickAt": {
    "jarvis": "2026-12-09T00:55:40.898Z",
    "jamie": "2026-12-09T00:56:01.218Z",
    "graham": "2026-12-09T00:56:21.538Z",
-   "freakas": "2026-12-09T00:56:51.785Z"
+   "freakas": "2026-12-09T00:56:51.785Z",
+   "ryan": "2026-12-09T00:57:11.162Z"
   },
   "auto": {},
   "startedAt": "2026-12-09T00:55:05.981Z",
-  "clockAt": "2026-12-09T00:56:51.785Z",
-  "paused": null
+  "clockAt": "2026-12-09T00:57:11.162Z",
+  "paused": null,
+  "doneAt": "2026-12-09T00:57:11.162Z"
  },
  "archive": [
   {
