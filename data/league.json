@@ -1,7 +1,7 @@
 {
  "v": 1,
  "name": "NHL 27 League",
- "season": "Season 1",
+ "season": "Season 2",
  "createdAt": "2026-10-13T20:03:46.747Z",
  "players": [
   {
@@ -83,7 +83,7 @@
  "draft": null,
  "archive": [
   {
-   "season": "Season 1 (original 8-player league)",
+   "season": "Season 1",
    "finishedAt": "2026-12-09T00:47:26.295Z",
    "champion": null,
    "championTeam": "",
@@ -409,7 +409,7 @@
      "assists": {
       "h": [
        [
-        "D’Astous"
+        "D\u2019Astous"
        ],
        []
       ],
