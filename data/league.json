@@ -62,7 +62,7 @@
   "ct": "2iaq8+uah3bh8McHvbjx97BcdMv0/BwTcYKVWUEETmuXNWneScZJo0E6lEUZnVY9SNsHDC+gjnEieLIZjvk2p0fSy7MtWWlmcJqolH37ycYSB0pExnE2lukwEC6K5fuJtD626dKKkN0ECCLTlQ=="
  },
  "games": [],
- "phase": "setup",
+ "phase": "draft",
  "history": [],
  "divisions": {
   "A": {
@@ -80,7 +80,21 @@
   "ryan"
  ],
  "playoffs": null,
- "draft": null,
+ "draft": {
+  "order": [
+   "jarvis",
+   "jamie",
+   "graham",
+   "freakas",
+   "ryan"
+  ],
+  "picks": {},
+  "pickAt": {},
+  "auto": {},
+  "startedAt": "2026-12-09T00:55:05.981Z",
+  "clockAt": "2026-12-09T00:55:05.981Z",
+  "paused": null
+ },
  "archive": [
   {
    "season": "Season 1",
@@ -409,7 +423,7 @@
      "assists": {
       "h": [
        [
-        "D\u2019Astous"
+        "D’Astous"
        ],
        []
       ],
