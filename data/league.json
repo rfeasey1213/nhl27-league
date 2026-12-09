@@ -11,7 +11,7 @@
   },
   {
    "u": "jarvis",
-   "team": "",
+   "team": "Ottawa Senators",
    "host": false
   },
   {
@@ -88,11 +88,15 @@
    "freakas",
    "ryan"
   ],
-  "picks": {},
-  "pickAt": {},
+  "picks": {
+   "jarvis": "OTT"
+  },
+  "pickAt": {
+   "jarvis": "2026-12-09T00:55:40.898Z"
+  },
   "auto": {},
   "startedAt": "2026-12-09T00:55:05.981Z",
-  "clockAt": "2026-12-09T00:55:05.981Z",
+  "clockAt": "2026-12-09T00:55:40.898Z",
   "paused": null
  },
  "archive": [
