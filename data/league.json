@@ -15,6 +15,16 @@
    "host": false
   },
   {
+   "u": "jamie",
+   "team": "",
+   "host": false
+  },
+  {
+   "u": "graham",
+   "team": "",
+   "host": false
+  },
+  {
    "u": "freakas",
    "team": "",
    "host": false
@@ -35,6 +45,16 @@
    "salt": "/fF9vbjiYE47z02bwwIB+Q==",
    "iv": "GqQ/ykTypKowOi3z",
    "ct": "kgDzHPVIBYfgWCaa2K/AMCkVsR2on3/f9dLezrC5IN8xgBReDJM/3XQQxVbNVY+K"
+  },
+  "jamie": {
+   "salt": "14PIezwMbxbXgatZdJ3gng==",
+   "iv": "S1ulFFMdFkQlXf8g",
+   "ct": "VkXSUxo2hCJI0X+7AyfGy2+/Losu5JQrGtJkzl3C6y1OEw90g/neNDjwvLbKDpYE"
+  },
+  "graham": {
+   "salt": "1YBewQw68JT+Ce8wAVhTSQ==",
+   "iv": "FrhebrQtoQiZ0h6q",
+   "ct": "mOmqi1tTj3xq/8EDAmaO+EugjbbHRheWXzMwAl0JA/j04kfj1nDcwC4dNjSypH99"
   }
  },
  "tokenBox": {
@@ -55,7 +75,9 @@
  "draftOrder": [
   "freakas",
   "ryan",
-  "jarvis"
+  "graham",
+  "jarvis",
+  "jamie"
  ],
  "playoffs": null,
  "draft": null,
