@@ -1250,7 +1250,8 @@
     "jamie": 0.2,
     "graham": 0.2,
     "freakas": 0.2
-   }
+   },
+   "revealedAt": "2026-12-09T00:54:53.540Z"
   }
  ],
  "lottery": {
@@ -1262,10 +1263,7 @@
   },
   "draws": 3
  },
- "lotteryLive": {
-  "run": 0,
-  "revealed": 2
- },
+ "lotteryLive": null,
  "news": [],
  "adjust": {}
 }
