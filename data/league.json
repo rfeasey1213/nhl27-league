@@ -73,11 +73,11 @@
   }
  },
  "draftOrder": [
-  "freakas",
-  "ryan",
-  "graham",
   "jarvis",
-  "jamie"
+  "jamie",
+  "graham",
+  "freakas",
+  "ryan"
  ],
  "playoffs": null,
  "draft": null,
@@ -1218,7 +1218,41 @@
  "mvpVotes": {},
  "gamesPer": 12,
  "playoffSpots": 2,
- "lotteryRuns": [],
+ "lotteryRuns": [
+  {
+   "at": "2026-12-09T00:54:46.313Z",
+   "by": "ryan",
+   "tiers": {
+    "ryan": 2,
+    "jarvis": 2,
+    "jamie": 2,
+    "graham": 2,
+    "freakas": 2
+   },
+   "balls": {
+    "1": 8,
+    "2": 15,
+    "3": 25,
+    "4": 40
+   },
+   "draws": 3,
+   "order": [
+    "jarvis",
+    "jamie",
+    "graham",
+    "freakas",
+    "ryan"
+   ],
+   "lotteryPicks": 3,
+   "firstOdds": {
+    "ryan": 0.2,
+    "jarvis": 0.2,
+    "jamie": 0.2,
+    "graham": 0.2,
+    "freakas": 0.2
+   }
+  }
+ ],
  "lottery": {
   "balls": {
    "1": 8,
@@ -1228,7 +1262,10 @@
   },
   "draws": 3
  },
- "lotteryLive": null,
+ "lotteryLive": {
+  "run": 0,
+  "revealed": 0
+ },
  "news": [],
  "adjust": {}
 }
