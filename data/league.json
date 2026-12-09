@@ -26,7 +26,7 @@
   },
   {
    "u": "freakas",
-   "team": "",
+   "team": "Edmonton Oilers",
    "host": false
   }
  ],
@@ -91,16 +91,18 @@
   "picks": {
    "jarvis": "OTT",
    "jamie": "MIN",
-   "graham": "NJD"
+   "graham": "NJD",
+   "freakas": "EDM"
   },
   "pickAt": {
    "jarvis": "2026-12-09T00:55:40.898Z",
    "jamie": "2026-12-09T00:56:01.218Z",
-   "graham": "2026-12-09T00:56:21.538Z"
+   "graham": "2026-12-09T00:56:21.538Z",
+   "freakas": "2026-12-09T00:56:51.785Z"
   },
   "auto": {},
   "startedAt": "2026-12-09T00:55:05.981Z",
-  "clockAt": "2026-12-09T00:56:21.538Z",
+  "clockAt": "2026-12-09T00:56:51.785Z",
   "paused": null
  },
  "archive": [
