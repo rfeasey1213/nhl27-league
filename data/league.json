@@ -16,7 +16,7 @@
   },
   {
    "u": "jamie",
-   "team": "",
+   "team": "Minnesota Wild",
    "host": false
   },
   {
@@ -89,14 +89,16 @@
    "ryan"
   ],
   "picks": {
-   "jarvis": "OTT"
+   "jarvis": "OTT",
+   "jamie": "MIN"
   },
   "pickAt": {
-   "jarvis": "2026-12-09T00:55:40.898Z"
+   "jarvis": "2026-12-09T00:55:40.898Z",
+   "jamie": "2026-12-09T00:56:01.218Z"
   },
   "auto": {},
   "startedAt": "2026-12-09T00:55:05.981Z",
-  "clockAt": "2026-12-09T00:55:40.898Z",
+  "clockAt": "2026-12-09T00:56:01.218Z",
   "paused": null
  },
  "archive": [
